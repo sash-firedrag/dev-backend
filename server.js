@@ -46,7 +46,7 @@ app.use(cors({
   origin: 'http://localhost:3000',
   credentials: true
 }));
-app.use(express.static(path.join(__dirname, '../frontend')));
+app.use(express.static(path.join(__dirname, '../dev-frontend')));
 app.use(bodyParser.json());
 app.use(session({
   secret: 'attendance_secret',
